@@ -1,0 +1,1 @@
+function e(e,t,n){return t.disabled?(t.draw=0,e.g.setStatus(t,`disabled`),!1):e.flood.flooded(t)?(t.draw=0,e.g.setStatus(t,`flooded`),!1):e.connected(t)?!0:(t.draw=n,e.g.setStatus(t,`disconnected`),!1)}function t(e,t){e.g.setStatus(t,t.sat<=1e-6?`no_power`:t.sat<.999?`low_power`:`working`)}export{t as n,e as t};
