@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t){let n=e.get(t);return n||(n={rects:{a:null,b:null},active:`a`,view:`a`,unit:`min`,samples:{a:[],b:[]},sigs:{a:``,b:``},detour:!1},e.set(t,n)),n}function n(t){e.delete(t)}export{t as n,n as t};

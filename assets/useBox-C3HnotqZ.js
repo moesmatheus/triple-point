@@ -1,0 +1,1 @@
+import{a as e,c as t,i as n}from"./preact-CN_i4WcB.js";function r(){let r=n(null),[i,a]=t([0,0]);return e(()=>{let e=r.current;if(!e)return;let t=()=>a(t=>t[0]===e.clientWidth&&t[1]===e.clientHeight?t:[e.clientWidth,e.clientHeight]);t();let n=new ResizeObserver(t);return n.observe(e),()=>n.disconnect()},[]),[r,i[0],i[1]]}export{r as t};
