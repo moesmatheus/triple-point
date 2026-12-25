@@ -1,0 +1,1 @@
+import{l as e,s as t}from"./preact-CN_i4WcB.js";import{an as n,nn as r}from"./common-puN2IjCT.js";function i(){let[,i]=t(e=>e+1,0);return e(()=>n(()=>i(0)),[]),r()}var a=(e,t)=>r().touch?t:e;export{i as n,a as t};
